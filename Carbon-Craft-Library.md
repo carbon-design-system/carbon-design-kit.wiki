@@ -1,4 +1,4 @@
-> Disclaimer: Unfortunately for the time being, the Carbon Craft Library is only available to IBM employees
+> Disclaimer: Unfortunately for the time being, the Carbon Craft Library is only available to IBM employees.
 
 ### 1. Sync Carbon Design System Library to your computer
 
