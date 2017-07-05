@@ -1,6 +1,6 @@
 > Disclaimer: Unfortunately for the time being, the Carbon Craft Library is only available to IBM employees.
 
-### 1. Sync Carbon Design System Library to your computer
+### 1. Sync Carbon Design System Library to your computer 
 
 Sync the [Carbon Design System Library folder](https://ibm.box.com/s/l64p4pfixkyh1tfpa7yrh50bt3nj31xy) to your computer via Box Sync. Select `Carbon Design System.library` file and go to **More Options > More Actions > Sync**. Syncing the folder allows for automatic, real-time updates to the library.
 
