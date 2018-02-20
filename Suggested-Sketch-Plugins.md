@@ -1,7 +1,7 @@
 ## Basic File Maintenance
 
 #### [Clean Up Useless Groups](https://github.com/bomberstudios/Cleanup-Useless-Groups)
-Select layers and easily get rid of useless groups. Very easy to use and makes messy layer much easier to use.
+Select layers or a grouping(s) to easily get rid of useless groups.
 
 #### [Spell Checker](https://github.com/Tallwave/sketch-spellcheck-all-layers)
 Check all spelling on a Sketch page.
