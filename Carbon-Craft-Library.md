@@ -1,4 +1,6 @@
-> Disclaimer: Unfortunately for the time being, the Carbon Craft Library is only available to IBM employees.
+#### CRAFT IS NO LONGER SUPPORTED BY THE CARBON TEAM, PLEASE CHECK OUT OUR SKETCH LIBRARIES WORK INSTEAD.
+
+***
 
 ### 1. Sync Carbon Design System Library to your computer 
 
