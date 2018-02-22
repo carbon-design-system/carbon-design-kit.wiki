@@ -14,7 +14,7 @@
 <img width="632" alt="Sketch Preference modal, Libraries tab" src="https://media.github.ibm.com/user/10073/files/7325a73c-1714-11e8-9917-8706fb8feff4">
 
 3. Locate the `Carbon Design Kit` Sketch file inside the folder `Carbon Design Kit x.x.x` and select it.
-4. The file should now appear under the Libraries tab.
+4. The file should now appear under the Libraries tab in the Preferences modal.
 5. Close preferences and click on `Insert` in the Sketch toolbar. There should now be a menu item labeled Carbon Design Kit.
 
 <img width="412" alt="Navigating to Sketch Libraries through the toolbar > insert" src="https://media.github.ibm.com/user/10073/files/10bac65e-1714-11e8-8b68-b759a0effa7f">
