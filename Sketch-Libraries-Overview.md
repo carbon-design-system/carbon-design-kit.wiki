@@ -10,7 +10,7 @@
 1. In the Mac toolbar go to `Sketch > Preferences` or press `⌘,`.
 <img width="413" alt="sNavigating to Preferences through the Mac toolbar > Sketch > preferences" src="https://media.github.ibm.com/user/10073/files/43dee222-1714-11e8-8f78-9875347907ef">
 
-2. Navigate to the `Libraries` tab and click `Add Library...`.
+2. Navigate to the `Libraries` tab and click `Add Library...` button.
 <img width="632" alt="Sketch Preference modal, Libraries tab" src="https://media.github.ibm.com/user/10073/files/7325a73c-1714-11e8-9917-8706fb8feff4">
 
 3. Locate the `Carbon Design Kit` Sketch file inside the folder `Carbon Design Kit x.x.x` and select it.
