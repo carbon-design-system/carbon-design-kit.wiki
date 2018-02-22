@@ -37,7 +37,9 @@ To update to the latest library version you will need to download the newest ver
 2. Navigate to your downloads folder and look for the folder named `Carbon_Design_Kit_8.x.x`.
 3. Open the folder and look for the Sketch file named `Carbon Design Kit` and copy it.
 4. Navigate to the location where you stored your first `Carbon Design Kit` download (per the instructions above) and paste the newly downloaded version in this folder.
-5. A modal will appear asking if you want to "Keep both, stop, or replace" the old file, click *replace*. This will ensure that the Carbon Design Kit Library you previously imported into Sketch will be updated with the most recent changes.
+5. A modal will appear asking if you want to “Keep both, stop, or replace” the old file, click *replace*. This will ensure that the Carbon Design Kit Library you previously imported into Sketch will be updated with the most recent changes.
+<img width="511" alt="Image of the 'Keep both, stop, or replace' modal " src="https://media.github.ibm.com/user/10073/files/ee895bf4-175e-11e8-98de-090c94505eba">
+
 6. When you open any Sketch file the Carbon Design Kit Library should reflect the latest changes with the exception of any symbols currently in use in that particular Sketch file. To update those components, navigate to the notifications badge in the upper right hand corner, click `Library Update Available` to activate a modal that let's you see and accept the changes between versions. 
 ![Library notifications in upper right hand corner of Sketch UI](https://media.github.ibm.com/user/10073/files/8e037e1e-1717-11e8-8b31-dc4c97495793)
 <img width="1552" alt="Symbol library changes comparison modal" src="https://media.github.ibm.com/user/10073/files/b5bc1d58-1717-11e8-941f-79c3963f6135">
