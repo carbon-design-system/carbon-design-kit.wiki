@@ -1,8 +1,9 @@
 ## Sketch Library Basics 
 
-- [Tutorial](https://www.youtube.com/watch?v=suP1sOU4J3E) for Sketch 47 libraries
-- [Article](https://medium.com/ux-power-tools/sketch-libraries-how-they-work-and-the-crazy-stuff-you-can-do-with-them-fc10f142ac80) about Sketch 47 library capabilities
+- Basic Sketch 47 Libraries [tutorial](https://www.youtube.com/watch?v=suP1sOU4J3E) 
 - _Carbon specific library tutorial coming soon_
+- [Article](https://medium.com/ux-power-tools/sketch-libraries-how-they-work-and-the-crazy-stuff-you-can-do-with-them-fc10f142ac80) about Sketch 47 library capabilities
+
 
 ## Importing Carbon Libraries
 > For visual learners: `4:02-5:10` in the video linked above covers this.
