@@ -1,7 +1,14 @@
 ## Sketch Library Basics 
 
+**Carbon specific Sketch library [tutorial](https://www.youtube.com/watch?v=Tm-s0Hcbwck&t=500s)**
+  - `0:00` - How to download the Carbon Sketch Kit
+  - `4:22` - How to import a Sketch Library
+  - `7:23` - How the Carbon Library is organized
+  - `11:26` - Brief overview of library symbols and override panel basics
+  - `17:15`- How to get and accept library updates/notifications
+
+**Additional Tutorials**
 - Basic Sketch 47 Libraries [tutorial](https://www.youtube.com/watch?v=suP1sOU4J3E) 
-- _Carbon specific library tutorial coming soon_
 - [Article](https://medium.com/ux-power-tools/sketch-libraries-how-they-work-and-the-crazy-stuff-you-can-do-with-them-fc10f142ac80) about Sketch 47 library capabilities
 
 
