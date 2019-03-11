@@ -1,6 +1,6 @@
 Please use this structure when making contributions to the kit. This will ensure that file structure it kept consistent for easy use. Thanks!
 
-### Overall symbol naming
+### Overall symbol naming rules
 * always singular, not plural
 * all lowercase letters
 * spacing before and after / 
@@ -9,22 +9,9 @@ Please use this structure when making contributions to the kit. This will ensure
 * 01, 02, 03 numbering etc
 * no cursor in symbols
 
+## Carbon Design Kit
 
-# Design Language library examples
-
-### Elements
-
-| [element type] | [category]  | [breakpoint size]   | [specific style] | [token/name] | [size] |
-| :------------- |:------------| :-------------------| :----------------| :------------| :------|
-| color          | blue        | -                   | -                | blue-60      | -      |
-| icons          | navigation  | -                   | chevron          | -            | 16     |
-| pictograms     | retail      | -                   | -                | assistant    | -      |
-| type           | editorial   | lg(1056 breakpoint) | gray-50          | display-02   | -      |
-
-
-# IBM Design System:
-
-### Symbol states:
+### Component states:
 Follow this order of states. Not all components will have all of these states, if states are not necessary just skip them.
 
 * 01 enabled
@@ -43,13 +30,19 @@ Follow this order of states. Not all components will have all of these states, i
 * 14 disabled selected
 * 15 error
 
-
-# Digital & Carbon Design library examples
-
-### Components
+### Component symbol naming structure
 
 | [element] | [component name] | [type]   | [sub-type]| [content type]      | [state]   |
 | :---------| :----------------|:---------|:----------| :-------------------| :---------|
 | component | button           | primary  | -         | text                | 01 enabled|
 | component | radio button     | group    | -         | 1 item              | -         |
 | component | link             | secondary| standalone| text and icon right | 02 hover  |
+
+## Design Language naming structure
+
+| [element type] | [category]  | [breakpoint size]   | [specific style] | [token/name] | [size] |
+| :------------- |:------------| :-------------------| :----------------| :------------| :------|
+| color          | blue        | -                   | -                | blue-60      | -      |
+| icons          | navigation  | -                   | chevron          | -            | 16     |
+| pictograms     | retail      | -                   | -                | assistant    | -      |
+| type           | editorial   | lg(1056 breakpoint) | gray-50          | display-02   | -      |
