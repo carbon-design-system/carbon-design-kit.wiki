@@ -9,9 +9,7 @@ Please use this structure when making contributions to the kit. This will ensure
 * 01, 02, 03 numbering etc
 * no cursor in symbols
 
-## Carbon Design Kit
-
-### Component states:
+## Component states:
 Follow this order of states. Not all components will have all of these states, if states are not necessary just skip them.
 
 * 01 enabled
@@ -30,7 +28,7 @@ Follow this order of states. Not all components will have all of these states, i
 * 14 disabled selected
 * 15 error
 
-### Component symbol naming structure
+## Component symbol naming structure
 
 | [element] | [component name] | [type]   | [sub-type]| [content type]      | [state]   |
 | :---------| :----------------|:---------|:----------| :-------------------| :---------|
