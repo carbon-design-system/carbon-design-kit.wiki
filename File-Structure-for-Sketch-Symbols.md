@@ -1,4 +1,4 @@
-Please use this structure when making contributions to the kit. This will ensure that file structure it kept consistent for easy designer use. Thanks!
+Please use this structure when making contributions to the kit. This will ensure that file structure it kept consistent for easy use. Thanks!
 
 ### Overall symbol naming
 * always singular, not plural
