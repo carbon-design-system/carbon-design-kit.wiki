@@ -1,7 +1,7 @@
-# What is a new tool?
+## What is a new tool?
 A new tool example would be Sketch, Axure, Adobe XD, Figma, etc. This is not contribution for add-on Sketch libraries. 
 
-# Phase 1: Internal trial
+## Phase 1: Internal trial
 
 ### Requirements:
 
@@ -34,7 +34,7 @@ A new tool example would be Sketch, Axure, Adobe XD, Figma, etc. This is not con
    - icons
 
 
-# Phase 2: Public Beta
+## Phase 2: Public Beta
 
 ### Requirements
 _In addition to all the requirements list in Phase 1: internal release_
@@ -60,7 +60,7 @@ Collaborate with the Carbon team to add website pages.
    - icons
 
 
-# Phase 3: GA
+## Phase 3: GA
 _In addition to all the requirements list in Phase 1 and 2_
 
 ### Requirements
