@@ -28,6 +28,7 @@ Follow this order of states. Not all components will have all of these states, i
 * 14 disabled
 * 15 disabled unselected
 * 16 disabled selected
+* 17 skeleton
 
 
 ## Component symbol naming structure
