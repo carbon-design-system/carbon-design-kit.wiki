@@ -23,10 +23,12 @@ Follow this order of states. Not all components will have all of these states, i
 * 09 unselected focus
 * 10 filled
 * 11 visited
-* 12 disabled
-* 13 disabled unselected
-* 14 disabled selected
-* 15 error
+* 12 error
+* 13 warning
+* 14 disabled
+* 15 disabled unselected
+* 16 disabled selected
+
 
 ## Component symbol naming structure
 
